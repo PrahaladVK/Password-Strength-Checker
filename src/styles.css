@@ -1,0 +1,112 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+}
+
+.card {
+  max-width: 440px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #181818;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px #0005;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+label {
+  font-weight: 500;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  font-size: 18px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #222;
+  color: #fff;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+.primary {
+  width: 100%;
+  margin: 12px 0;
+  padding: 10px;
+  background: #1e40af;
+  font-weight: 500;
+}
+
+.strength {
+  font-weight: bold;
+}
+
+.meter {
+  height: 8px;
+  border-radius: 8px;
+  background: #333;
+}
+
+.meter > div {
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.2s;
+}
+
+.breach {
+  color: #fbbf24;
+}
+
+.error,
+li {
+  color: #f87171;
+  font-size: 14px;
+}
+
+footer {
+  margin-top: 24px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+a {
+  color: #38bdf8;
+}
